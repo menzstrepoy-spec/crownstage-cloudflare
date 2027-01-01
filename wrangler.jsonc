@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "crownstage",
+  "main": "./src/index.js",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "crownstage-db",
+      "database_id": "613b5890-25f1-48cd-b77a-dc5635cb0441"
+    }
+  ]
+}
